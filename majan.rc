@@ -1,0 +1,138 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 日本語 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(932)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+MAJAN MENU DISCARDABLE 
+BEGIN
+    POPUP "ゲーム(&G)"
+    BEGIN
+        MENUITEM "新しく始める(&R)",            IDM_RESET
+        MENUITEM "元に戻す(&U)",                IDM_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "終了(&E)",                    IDM_APPEXIT
+    END
+    POPUP "設定(&O)"
+    BEGIN
+        MENUITEM "初級",                        IDM_MODE_EASY
+        MENUITEM "中級",                        IDM_MODE_NORMAL
+        MENUITEM "上級",                        IDM_MODE_HARD
+        MENUITEM SEPARATOR
+        MENUITEM "ルール",                      IDM_OPTION_RULE
+    END
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_CHUN                BITMAP  DISCARDABLE     "chun.bmp"
+IDB_HATSU               BITMAP  DISCARDABLE     "hatsu.bmp"
+IDB_NAN                 BITMAP  DISCARDABLE     "nan.bmp"
+IDB_PE                  BITMAP  DISCARDABLE     "pe.bmp"
+IDB_PINZU1              BITMAP  DISCARDABLE     "pinzu1.bmp"
+IDB_PINZU2              BITMAP  DISCARDABLE     "pinzu2.bmp"
+IDB_PINZU3              BITMAP  DISCARDABLE     "pinzu3.bmp"
+IDB_PINZU4              BITMAP  DISCARDABLE     "pinzu4.bmp"
+IDB_PINZU5              BITMAP  DISCARDABLE     "pinzu5.bmp"
+IDB_PINZU6              BITMAP  DISCARDABLE     "pinzu6.bmp"
+IDB_PINZU7              BITMAP  DISCARDABLE     "pinzu7.bmp"
+IDB_PINZU8              BITMAP  DISCARDABLE     "pinzu8.bmp"
+IDB_PINZU9              BITMAP  DISCARDABLE     "pinzu9.bmp"
+IDB_SHA                 BITMAP  DISCARDABLE     "sha.bmp"
+IDB_SOUZU1              BITMAP  DISCARDABLE     "souzu1.bmp"
+IDB_SOUZU2              BITMAP  DISCARDABLE     "souzu2.bmp"
+IDB_SOUZU3              BITMAP  DISCARDABLE     "souzu3.bmp"
+IDB_SOUZU4              BITMAP  DISCARDABLE     "souzu4.bmp"
+IDB_SOUZU5              BITMAP  DISCARDABLE     "souzu5.bmp"
+IDB_SOUZU6              BITMAP  DISCARDABLE     "souzu6.bmp"
+IDB_SOUZU7              BITMAP  DISCARDABLE     "souzu7.bmp"
+IDB_SOUZU8              BITMAP  DISCARDABLE     "souzu8.bmp"
+IDB_SOUZU9              BITMAP  DISCARDABLE     "souzu9.bmp"
+IDB_TON                 BITMAP  DISCARDABLE     "ton.bmp"
+IDB_WANZU1              BITMAP  DISCARDABLE     "wanzu1.bmp"
+IDB_WANZU2              BITMAP  DISCARDABLE     "wanzu2.bmp"
+IDB_WANZU3              BITMAP  DISCARDABLE     "wanzu3.bmp"
+IDB_WANZU4              BITMAP  DISCARDABLE     "wanzu4.bmp"
+IDB_WANZU5              BITMAP  DISCARDABLE     "wanzu5.bmp"
+IDB_WANZU6              BITMAP  DISCARDABLE     "wanzu6.bmp"
+IDB_WANZU7              BITMAP  DISCARDABLE     "wanzu7.bmp"
+IDB_WANZU8              BITMAP  DISCARDABLE     "wanzu8.bmp"
+IDB_WANZU9              BITMAP  DISCARDABLE     "wanzu9.bmp"
+IDB_HAKU                BITMAP  DISCARDABLE     "haku.bmp"
+IDB_POINT_0             BITMAP  DISCARDABLE     "point_1.bmp"
+IDB_POINT_1             BITMAP  DISCARDABLE     "bitmap1.bmp"
+IDB_POINT_2             BITMAP  DISCARDABLE     "bmp00001.bmp"
+IDB_POINT_3             BITMAP  DISCARDABLE     "bmp00002.bmp"
+IDB_POINT_4             BITMAP  DISCARDABLE     "bmp00003.bmp"
+IDB_POINT_5             BITMAP  DISCARDABLE     "bmp00004.bmp"
+IDB_POINT_6             BITMAP  DISCARDABLE     "bmp00005.bmp"
+IDB_POINT_7             BITMAP  DISCARDABLE     "bmp00006.bmp"
+IDB_POINT_8             BITMAP  DISCARDABLE     "bmp00007.bmp"
+IDB_POINT_9             BITMAP  DISCARDABLE     "bmp00008.bmp"
+#endif    // 日本語 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
